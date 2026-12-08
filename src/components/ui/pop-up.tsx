@@ -8,7 +8,7 @@ import {
   Image, 
   SafeAreaView 
 } from 'react-native';
-import { MaterialIcons } from '@expo/vector-icons';
+import { MaterialIcons } from '@react-native-vector-icons/material-icons';
 
 interface PopUpDeleteProps {
   visible: boolean;

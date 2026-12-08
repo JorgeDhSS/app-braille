@@ -6,7 +6,7 @@ import {
   Text
 } from 'react-native';
 import { Slot, useRouter, useSegments } from 'expo-router';
-import { MaterialIcons } from '@expo/vector-icons'; 
+import { MaterialIcons } from '@react-native-vector-icons/material-icons';
 import PopUpDelete from '../components/ui/pop-up';
 
 export default function TabLayout() {

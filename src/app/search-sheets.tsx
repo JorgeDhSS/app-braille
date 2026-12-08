@@ -12,7 +12,7 @@ import {
   Image,
   ScrollView
 } from 'react-native';
-import { MaterialIcons } from '@expo/vector-icons';
+import { MaterialIcons } from '@react-native-vector-icons/material-icons';
 const { width } = Dimensions.get('window');
 const ANCHO_TARJETA = width * 0.45;
 
